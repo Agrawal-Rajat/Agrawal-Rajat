@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://rajatagrawal.me/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/the-rajat-agrawal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:agrawal21rajat@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/u/emperorrajat"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
@@ -104,33 +105,45 @@ const rajat = {
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 Codeshor AI</h3>
-      <p>An AI-driven customer support ecosystem with <b>Retrieval-Augmented Generation (RAG)</b>, custom embeddings, and a <b>drop-in web chat widget</b> any site can embed.</p>
+      <p>A <b>multi-tenant AI chatbot SaaS</b>: businesses paste one script tag and get a support assistant that answers from their own data using <b>RAG over OpenAI embeddings</b>, captures leads, and feeds separate admin and client dashboards.</p>
       <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white"/>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+      <br/><br/>
+      <a href="https://ai.codeshor.com/"><img src="https://img.shields.io/badge/Live_Site-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Site" /></a>
+      <a href="https://github.com/Agrawal-Rajat/codeshor-ai-backend"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Backend Code" /></a>
+      <a href="https://codeshor-ai-admin-ui.vercel.app"><img src="https://img.shields.io/badge/Admin_UI-1E3A8A?style=for-the-badge&logo=vercel&logoColor=white" alt="Admin Dashboard" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>🏛️ Grievance Management System</h3>
-      <p>A secure, <b>role-based</b> grievance resolution portal built for <b>Medi-Caps University</b>, with integrated transactional SMS and email notifications.</p>
+      <p>A secure, <b>role-based</b> grievance resolution portal built for and <b>live at Medi-Caps University</b>, with integrated transactional SMS and email notifications.</p>
       <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white"/>
       <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
       <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+      <br/><br/>
+      <a href="https://grievance.medicaps.ac.in/"><img src="https://img.shields.io/badge/Live_Site-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Site" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 Bhartiy.in</h3>
-      <p>An all-in-one <b>community super-app</b>: matrimony, job listings, tech blogs, devotional content, and a thrift marketplace, all on one platform.</p>
+      <h3>🧲 NeoSource</h3>
+      <p>A <b>recruitment platform</b> where recruiters post jobs and manage candidates from one admin dashboard. Built the <b>REST API, MongoDB data model and deployment</b>, then tuned performance with real usage data.</p>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Tailwind-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white"/>
+      <br/><br/>
+      <a href="https://neosource.in/"><img src="https://img.shields.io/badge/Live_Site-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Site" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🌙 MoonHack Official Website</h3>
-      <p>An interactive, fully responsive hackathon website with engaging <b>micro-interactions</b> and smooth <b>GSAP</b> animations.</p>
-      <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black"/>
+      <h3>✨ Personal Portfolio</h3>
+      <p>My corner of the web: selected work, a dozen-plus shipped projects with live links, my stack, and a hero card styled as a <b>live API response</b> (<code>GET /api/rajat → 200 OK</code>).</p>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+      <br/><br/>
+      <a href="https://rajatagrawal.me/"><img src="https://img.shields.io/badge/Live_Site-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Site" /></a>
     </td>
   </tr>
 </table>
@@ -171,6 +184,7 @@ const rajat = {
 </p>
 
 <p align="center">
+  <a href="https://rajatagrawal.me/"><img src="https://img.shields.io/badge/Visit_my_Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/the-rajat-agrawal"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:agrawal21rajat@gmail.com"><img src="https://img.shields.io/badge/Drop_a_Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://leetcode.com/u/emperorrajat"><img src="https://img.shields.io/badge/Race_me_on_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
