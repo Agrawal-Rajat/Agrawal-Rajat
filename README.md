@@ -35,7 +35,8 @@ const rajat = {
   education:   "B.Tech CSE (Final Year) @ Medi-Caps University, Indore",
   focus:       ["Backend Engineering", "System Design", "AI Integrations"],
   learning:    ["High-Scale System Design", "Advanced Backend Patterns", "Flutter"],
-  dsa:         "Active problem solver on LeetCode",
+  dsa:         "360+ problems solved on LeetCode",
+  cgpa:        9.25,
   openTo:      ["Backend", "Full Stack", "Software Engineering"],
   mission:     "Turn complex problem statements into production-ready software",
 
@@ -59,12 +60,12 @@ const rajat = {
 <table align="center">
   <tr>
     <td align="center" width="140"><b>💻 Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,js,py,cpp&perline=8" alt="Languages" /></td>
+    <td><img src="https://skillicons.dev/icons?i=java,js,ts,py,cpp&perline=8" alt="Languages" /></td>
   </tr>
   <tr>
     <td align="center"><b>⚙️ Backend & DB</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&perline=8" alt="Backend" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis,firebase&perline=8" alt="Backend" />
       <br/>
       <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
       <img src="https://img.shields.io/badge/REST_APIs-0EA5E9?style=flat-square&logo=fastapi&logoColor=white" alt="REST" />
@@ -72,7 +73,7 @@ const rajat = {
   </tr>
   <tr>
     <td align="center"><b>🎨 Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,vite,tailwind,materialui&perline=8" alt="Frontend" /></td>
+    <td><img src="https://skillicons.dev/icons?i=react,angular,vite,tailwind,materialui&perline=8" alt="Frontend" /></td>
   </tr>
   <tr>
     <td align="center"><b>🤖 AI</b></td>
